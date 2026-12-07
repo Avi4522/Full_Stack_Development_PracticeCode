@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <table>
+        <thead>
+            <tr>
+                <th scope="col"></th>
+            </tr>
+        </thead>
+    </table> -->
+    <h2>Registreation form</h2>
+    <form action="login-form">
+        <!-- name
+        email
+        mobile number
+        branch
+        gender 
+        address
+        button -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <div id="hide">
+            <p>Your name should be grater that 2 characters</p>
+        </div><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+
+        <label for="mobile">Mobile Number:</label>
+        <input type="tel" id="mobile" name="mobile">
+        <br><br>
+
+        <label for="branch">Branch:</label>
+        <select id="branch" name="branch">
+            <option value="">Select Branch</option>
+            <option value="cse">Computer Science</option>
+            <option value="ece">Electronics</option>
+            <option value="mech">Mechanical</option>
+            <option value="civil">Civil</option>
+        </select>
+        <br><br>
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <label for="address">Address:</label>
+        <textarea id="address" name="address" rows="4" cols="50"></textarea>
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+        <p id="error"></p>
+    </form>
+
+<!-- 
+    <table border="3">
+        <caption>Student result table</caption>
+        <thead>
+            <tr>
+                <th rowspan="2">Student</th>
+                <th scope="col">Sem 3</th>
+                <th scope="col">Sem 4</th>
+            </tr>
+            <tr>
+                <td>Web</td>
+                <td>Java</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Arnav</td>
+                <td>95</td>
+                <td>86</td>
+            </tr>
+        </tbody>
+    </table> -->
+
+    <button id="btn">DARK</button>
+    <script src="script.js"></script>
+</body>
+</html>

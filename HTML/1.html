@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+        # Exam Preparation: Computer Networks (Unit 1 & 2)
+
+---
+
+## UNIT 1: INTRODUCTION
+
+### A. Multiple Choice Questions (MCQs)
+
+**1.1 Reference Models (OSI, TCP/IP)**
+
+**Q1.** How many layers does the OSI reference model have?
+a) 4  b) 5  c) 7  d) 6
+**Answer: c) 7**
+
+**Q2.** Which layer of the OSI model is responsible for routing packets between different networks?
+a) Data Link  b) Network  c) Transport  d) Session
+**Answer: b) Network**
+
+**Q3.** The TCP/IP model combines which two OSI layers into a single "Application" layer?
+a) Physical + Data Link  b) Session, Presentation, Application  c) Network + Transport  d) Transport + Session
+**Answer: b) Session, Presentation, Application**
+
+**Q4.** Which layer is responsible for end-to-end reliable delivery of data?
+a) Network  b) Transport  c) Data Link  d) Physical
+**Answer: b) Transport**
+
+**1.2 X.25 / Frame Relay**
+
+**Q5.** X.25 is an example of which type of network service?
+a) Connectionless  b) Connection-oriented  c) Broadcast  d) Wireless
+**Answer: b) Connection-oriented**
+
+**Q6.** Frame Relay operates mainly at which layer(s)?
+a) Network and Transport  b) Physical and Data Link  c) Application only  d) Session only
+**Answer: b) Physical and Data Link**
+
+**Q7.** Compared to X.25, Frame Relay:
+a) Has more error checking overhead  b) Has less overhead and higher speed  c) Is only for LANs  d) Cannot use virtual circuits
+**Answer: b) Has less overhead and higher speed**
+
+**1.3 Guided Transmission Media**
+
+**Q8.** Which guided medium offers the highest bandwidth and immunity to electromagnetic interference?
+a) Twisted pair  b) Coaxial cable  c) Fiber optic cable  d) None
+**Answer: c) Fiber optic cable**
+
+**Q9.** Twisted pair cables reduce which effect by twisting the wires together?
+a) Attenuation  b) Crosstalk / EMI  c) Dispersion  d) Refraction
+**Answer: b) Crosstalk / EMI**
+
+**Q10.** Which type of fiber optic cable uses a single ray path and supports longer distances?
+a) Multimode  b) Single mode  c) Dual mode  d) Coaxial
+**Answer: b) Single mode**
+
+**1.4 Wireless Transmission**
+
+**Q11.** Which part of the electromagnetic spectrum is used by most Wi-Fi networks (2.4 GHz/5 GHz)?
+a) Infrared  b) Microwave  c) Visible light  d) X-rays
+**Answer: b) Microwave**
+
+**Q12.** Line-of-sight is a strict requirement for:
+a) Radio waves below 2 MHz  b) Microwave transmission  c) AM radio  d) Ground waves
+**Answer: b) Microwave transmission**
+
+**1.5 Public Switched Telephone Network (PSTN)**
+
+**Q13.** The "local loop" in PSTN connects:
+a) Two exchanges  b) Subscriber's phone to the local exchange  c) Two countries  d) Satellite to ground station
+**Answer: b) Subscriber's phone to the local exchange**
+
+**Q14.** PSTN traditionally uses which switching technique?
+a) Packet switching  b) Circuit switching  c) Message switching  d) Cell switching
+**Answer: b) Circuit switching**
+
+**1.6 Mobile Telephone System**
+
+**Q15.** In a cellular system, dividing a service area into small hexagonal regions is called:
+a) Roaming  b) Cell splitting  c) Handoff  d) Multiplexing
+**Answer: (Cell structuring, commonly called "cells") — the process of dividing coverage is cellular concept; splitting further is "cell splitting" → Answer: b) Cell splitting** (for the base concept, the small regions themselves are called *cells*)
+
+**Q16.** The process of transferring an ongoing call from one base station to another as a mobile user moves is called:
+a) Roaming  b) Handoff (Handover)  c) Multiplexing  d) Paging
+**Answer: b) Handoff (Handover)**
+
+---
+
+### B. Scenario-Based Questions
+
+**S1.** *A university wants to connect its 5 campuses located in different cities using a service provider's network with guaranteed virtual circuits and minimal error-checking overhead for speed. Which WAN technology (X.25 or Frame Relay) would you recommend, and why?*
+**Answer:** Frame Relay is recommended. It provides virtual-circuit-based connections like X.25 but with reduced error checking and overhead (relying on higher layers/end systems for error recovery), giving higher throughput — suitable for interconnecting geographically distributed campuses where speed matters more than layer-2 error correction.
+
+**S2.** *A network engineer needs to lay cable across a factory floor with heavy electrical machinery causing interference, over a distance of 2 km. Which guided transmission medium should be used and why?*
+**Answer:** Fiber optic cable, because it is immune to electromagnetic interference (uses light, not electrical signals) and supports long-distance, high-bandwidth transmission without significant attenuation, unlike twisted pair or coaxial cable which would suffer from EMI and signal loss over 2 km.
+
+**S3.** *You are designing communication between two ships in the open ocean, 50 km apart, with no obstacles. Should you use microwave or radio wave transmission? Justify.*
+**Answer:** Since microwave requires line-of-sight and works well over open, obstruction-free paths like the ocean, microwave transmission is suitable here (also used in ship-to-ship/ship-to-shore links). Radio waves (lower frequency) could also work but generally provide lower bandwidth; microwave is preferred for higher data rates when LOS is available.
+
+**S4.** *A mobile phone user is on a call while driving from one cell's coverage area into another. Explain, step-by-step, what happens at the network level to keep the call active.*
+**Answer:**
+1. The mobile unit's signal strength to the current base station (BS1) weakens as it moves away.
+2. The Mobile Switching Center (MSC) monitors signal strength and detects a stronger signal from the neighboring base station (BS2).
+3. The MSC initiates a handoff, allocating a channel on BS2.
+4. The call is transferred from BS1 to BS2 with minimal (ideally unnoticeable) interruption.
+5. The mobile device now communicates through BS2, and billing/routing records are updated accordingly.
+ 
+**S5.** *An application requires reliable, ordered delivery of a file between two computers on different networks with different physical hardware. Map this requirement onto the OSI layers involved and briefly state the role of each.*
+**Answer:**
+- **Physical Layer:** Transmits raw bits over the differing hardware media.
+- **Data Link Layer:** Handles framing and hardware addressing on each individual network/link.
+- **Network Layer:** Routes packets across the different networks (internetworking) using logical addressing.
+- **Transport Layer:** Ensures reliable, ordered, end-to-end delivery (e.g., via acknowledgments, sequencing, retransmission) regardless of underlying network differences.
+- **Application Layer:** Presents the file transfer service to the end user (e.g., FTP-like protocol).
+
+---
+
+### C. Numerical / Sum-Type Questions
+
+**N1.** A signal travels through a fiber optic cable of length 100 km at a speed of 2×10⁸ m/s. Calculate the propagation delay.
+**Solution:**
+Propagation delay = Distance / Speed = (100×10³ m) / (2×10⁸ m/s) = 5×10⁻⁴ s = **0.5 ms**
+
+**N2.** A satellite link has a one-way propagation delay of 270 ms. Calculate the total round-trip time (RTT) for a request-response exchange, ignoring processing/transmission time.
+**Solution:**
+RTT = 2 × one-way delay = 2 × 270 ms = **540 ms**
+
+**N3.** A channel has a bandwidth of 4 kHz and a signal-to-noise ratio (SNR) of 30 dB. Calculate the maximum data rate using Shannon's theorem.
+**Solution:**
+SNR (ratio) = 10^(30/10) = 10³ = 1000
+Capacity C = B log₂(1 + SNR) = 4000 × log₂(1001) ≈ 4000 × 9.966 ≈ **39,864 bps ≈ 39.86 kbps**
+
+---
+
+## UNIT 2: THE DATA LINK LAYER AND MEDIUM ACCESS SUBLAYER
+
+### A. Multiple Choice Questions (MCQs)
+
+**2.1 Design Issues**
+
+**Q1.** Which of these is NOT a design issue of the Data Link Layer?
+a) Framing  b) Flow control  c) Routing  d) Error control
+**Answer: c) Routing** (Routing is a Network layer function)
+
+**Q2.** The technique of inserting a special bit pattern to mark frame boundaries and avoid confusion with data is called:
+a) Piggybacking  b) Bit stuffing  c) Windowing  d) Multiplexing
+**Answer: b) Bit stuffing**
+
+**Q3.** Flow control mechanisms prevent:
+a) Routing loops  b) A fast sender from overwhelming a slow receiver  c) IP address conflicts  d) Frame collisions on Ethernet
+**Answer: b) A fast sender from overwhelming a slow receiver**
+
+**2.2 Error Detection and Correction**
+
+**Q4.** Which code allows both detection AND correction of single-bit errors?
+a) Parity bit  b) Checksum  c) CRC  d) Hamming Code
+**Answer: d) Hamming Code**
+
+**Q5.** CRC (Cyclic Redundancy Check) is based on:
+a) Simple addition  b) Polynomial division  c) XOR of parity bits only  d) Hamming distance
+**Answer: b) Polynomial division**
+
+**Q6.** The minimum Hamming distance required to detect d errors is:
+a) d  b) d+1  c) 2d  d) 2d+1
+**Answer: b) d+1**
+
+**Q7.** The minimum Hamming distance required to correct d errors is:
+a) d  b) d+1  c) 2d  d) 2d+1
+**Answer: d) 2d+1**
+
+**2.3 Elementary Data Link Protocols**
+
+**Q8.** In the Stop-and-Wait protocol, the sender:
+a) Sends multiple frames before waiting for ACK  b) Sends one frame and waits for ACK before sending the next  c) Never waits for ACK  d) Uses no acknowledgment
+**Answer: b) Sends one frame and waits for ACK before sending the next**
+
+**Q9.** The main drawback of the Stop-and-Wait protocol is:
+a) High error rate  b) Poor link utilization due to idle waiting time  c) It cannot detect errors  d) It requires large buffers
+**Answer: b) Poor link utilization due to idle waiting time**
+
+**Q10.** In Sliding Window protocols, the sender window size determines:
+a) The number of unacknowledged frames that can be sent  b) The frame size  c) The number of retransmissions  d) The checksum length
+**Answer: a) The number of unacknowledged frames that can be sent**
+
+---
+
+### B. Scenario-Based Questions
+
+**S1.** *Two devices are communicating over a noisy serial link where even single-bit errors can corrupt data. The application cannot tolerate any retransmission delay for correction. What kind of error-control code should be used, and why?*
+**Answer:** A forward error-correcting code such as the **Hamming Code** should be used, since it allows the receiver to detect and correct single-bit errors on its own, without needing retransmission — critical when delay for retransmission is unacceptable.
+
+**S2.** *A sender transmits large files using the Stop-and-Wait protocol over a satellite link (high propagation delay). The receiver reports very low throughput even though the link's bandwidth is high. Explain why, and suggest an improvement.*
+**Answer:** In Stop-and-Wait, the sender must wait for an ACK before sending the next frame. Over a high-delay (satellite) link, this idle waiting time dominates, so the effective throughput is far below the available bandwidth (poor bandwidth-delay product utilization). The improvement is to use a **Sliding Window protocol** (e.g., Go-Back-N or Selective Repeat) that allows multiple frames to be sent before waiting for acknowledgment, better utilizing the link's capacity.
+
+**S3.** *A frame's data content accidentally contains the same bit pattern used as the frame delimiter (e.g., "01111110" in HDLC-like framing). How does the data link layer prevent this from being misinterpreted as a frame boundary?*
+**Answer:** The data link layer uses **bit stuffing**: whenever five consecutive 1s appear in the data, the sender inserts an extra 0 after them. The receiver removes any 0 that follows five consecutive 1s before interpreting the data, ensuring the actual delimiter pattern is only recognized at true frame boundaries.
+
+**S4.** *A network administrator notices that a Go-Back-N protocol implementation retransmits many correctly received frames after a single frame is lost. A colleague suggests Selective Repeat instead. Explain the difference and why Selective Repeat would reduce unnecessary retransmissions.*
+**Answer:** In **Go-Back-N**, when a frame is lost or corrupted, the receiver discards all subsequently received frames (even correct ones) and the sender must retransmit everything from the lost frame onward. In **Selective Repeat**, the receiver buffers out-of-order but correctly received frames and only requests retransmission of the specific missing/corrupted frame, avoiding wasteful retransmission of already-correct frames — improving efficiency, especially on links with higher error rates.
+
+---
+
+### C. Numerical / Sum-Type Questions
+
+**N1. CRC Calculation**
+Given data bits: **1101011011** and generator polynomial G(x) = x⁴+x+1 (i.e., **10011**), find the CRC checksum (4 bits) appended to the data.
+
+**Solution:**
+1. Append 4 zeros (since generator has degree 4) to data: `11010110110000`
+2. Perform binary (XOR) division of `11010110110000` by `10011`:
+
+```
+11010110110000  ÷ 10011
+```
+Step-by-step XOR division:
+- 1101 → bring down → 11010 XOR 10011 = 01001
+- Continue: 10010 XOR 10011 = 00001
+- Continue bit-by-bit... (final remainder computed as below)
+
+Carrying out the full division yields remainder = **1110**
+
+3. Transmitted frame = Data + CRC = `1101011011` + `1110` = **11010110111110**
+
+*(Students should redo the XOR long division step-by-step in the exam; the key method is: append (n-1) zeros, XOR-divide by generator, remainder = CRC bits appended to original data.)*
+
+---
+
+**N2. Hamming Code — Error Correction**
+A receiver gets the 7-bit Hamming code **1011011** (using even parity, bit positions 1–7, where positions 1,2,4 are parity bits). Determine if there is an error, and if so, correct it.
+
+**Solution:**
+Label bits (position: value): 1:1, 2:0, 3:1, 4:1, 5:0, 6:1, 7:1
+
+Parity bit checks (even parity groups):
+- P1 checks positions 1,3,5,7 → 1,1,0,1 → sum = 3 (odd) → mismatch → contributes 1
+- P2 checks positions 2,3,6,7 → 0,1,1,1 → sum = 3 (odd) → mismatch → contributes 1
+- P4 checks positions 4,5,6,7 → 1,0,1,1 → sum = 3 (odd) → mismatch → contributes 1
+
+Error position = P4 P2 P1 (binary) = 1,1,1 = **7**
+
+So bit at position 7 is in error. Correct it by flipping: position 7 changes from 1 → 0.
+
+**Corrected code = 1011010**
+
+---
+
+**N3. Stop-and-Wait Efficiency**
+A link has bandwidth 1 Mbps, propagation delay 20 ms (one-way), and frame size 1000 bits. Calculate the efficiency of the Stop-and-Wait protocol (ignore ACK transmission time).
+
+**Solution:**
+- Transmission time, Tt = Frame size / Bandwidth = 1000 / 10⁶ = 1 ms
+- Propagation delay, Tp = 20 ms
+- Total cycle time = Tt + 2×Tp = 1 + 40 = 41 ms
+- Efficiency = Tt / (Tt + 2Tp) = 1 / 41 ≈ **0.0244 = 2.44%**
+
+*(This illustrates why Stop-and-Wait performs poorly on high-delay links — matches Scenario S2 above.)*
+
+---
+
+**N4. Sliding Window Size for Full Utilization**
+Using the same link as N3 (Bandwidth = 1 Mbps, Tp = 20 ms one-way, frame size = 1000 bits), determine the minimum window size needed for 100% link utilization.
+
+**Solution:**
+- Tt = 1 ms (as above)
+- Total round-trip cycle = Tt + 2Tp = 41 ms
+- Number of frames sendable in that time = Cycle time / Tt = 41 / 1 = 41
+- Minimum window size, W = **41 frames** (round up if not integer) to keep the link continuously busy.
+
+---
+
+**N5. Parity Check — Error Detection Limitation**
+A byte `10110101` is sent with an even-parity bit appended. During transmission, 2 bits get flipped: positions 3 and 6. Will the simple parity check detect this error?
+
+**Solution:**
+- Original byte: 1 0 1 1 0 1 0 1 → number of 1s = 5 (odd) → even parity bit = 1 → transmitted: `101101011`
+- Errors flip bit 3 (1→0) and bit 6 (1→0): new data = `10010001`1 → wait, recompute: flipping positions 3 and 6 of `10110101`: position3=1→0, position6=1→0 → `10010001`
+Wait- flipping two bits keeps the total parity (number of 1s) changing by an even amount (since two flips can be −2, 0, or +2 depending on original bit values), so overall parity (odd/even) is **unchanged**.
+- **Result: The parity check will NOT detect this 2-bit error** — this demonstrates the well-known limitation that simple parity can only reliably detect an ODD number of bit errors, not even numbers of errors.
+
+---
+
+## Quick Revision Tips
+- **OSI vs TCP/IP:** know layer count, functions, and mapping between models.
+- **X.25 vs Frame Relay:** connection-oriented, but Frame Relay = less overhead, more speed.
+- **Transmission media:** fiber > coax > twisted pair for bandwidth/noise immunity.
+- **Hamming code sums:** always identify redundant bit positions (powers of 2: 1,2,4,8…) and compute parity groups.
+- **CRC sums:** practice binary (XOR) long division carefully — a common source of exam errors.
+- **Stop-and-Wait vs Sliding Window:** know the efficiency formula `Tt / (Tt + 2Tp)` and how to compute optimal window size.
+
+    </h1>
+</body>
+</html>

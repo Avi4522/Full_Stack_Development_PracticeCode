@@ -1,0 +1,9 @@
+.dark {
+    background-color: black;
+    color: white;
+    opacity: 0.8;
+}
+
+#hide{
+    display: none;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form VALIDATION</title>
+</head>
+<body>
+    <H2>form validation</H2>
+    <p id="p"></p>
+    <input type="text" id="name" placeholder="enter name"><span id="s"></span><br><br>
+    <input type="txtphone" id="number" placeholder="enter your number"><br><br><span id="s1"></span>
+    <input type="button" id="btn" value="click me" onclick="">
+    <script>
+        let name = document.getElementById("name");
+        let number = document.getElementById("number");
+        let btn = document.getElementById("btn");
+
+        var str = /^[a-zA-Z]+$/;
+        var num = /^[0-9]{10}$/;
+
+        btn.addEventListener("click" , function(){
+            if(!str.test(name.value)) {
+                document.getElementById("s").style.color = 'red';
+                name.style.backgroundColor = 'yellow';
+                document.getElementById("s").innerHTML = 'Invalid input';
+                name.focus();
+            }
+            else
+            document.getElementById("s").innerHTML = '';
+        });
+
+    </script>
+</body>
+</html>

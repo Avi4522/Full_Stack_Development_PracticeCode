@@ -1,0 +1,21 @@
+Unicode in javascript
+'A'->41.....
+'a'->61......
+
+
+comparison operator 
+== depends only value 
+=== depends type and value both
+
+
+Truthy & falsy
+
+
+
+Alert & prompt
+alert("")
+console.error()
+console.warn()
+
+prompt-> display a dialog box that ask user for some input
+prompt()

@@ -1,0 +1,46 @@
+.face{
+    width: 400px;
+    height: 400px;
+    background-color: rgb(255, 140, 0);
+    border-radius: 50%;
+}
+
+.mouth{
+    width: 200px;
+    height: 75px;
+    background-color: rgb(183, 16, 16);
+    border-radius: 0 0 25px 25px;
+    position: absolute;
+    top: 250px;
+    right: 100px;
+    bottom: 100px;
+    left: 100px;
+}
+
+.circle1{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 75px;
+    right: 75px;
+    bottom: 200px;
+    left: 75px;
+}
+
+
+.circle2{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    right: 75px;
+    bottom: 0;
+    left: 165px;
+}
+
+
+

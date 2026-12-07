@@ -1,0 +1,101 @@
+/* universal selector */
+* {
+    font-family: Georgia;
+}
+
+/* element selector */
+h1,h3 {
+    color: #b92927;
+}
+
+/* id selector */
+#login {
+    background-color: white;
+}
+
+#signup {
+    background-color: #b92927;
+    color: white;
+}
+
+/* class selector */
+.a{
+    background-color: green;
+    color: aliceblue;
+}
+
+/* decendent selector */
+nav ul li a{
+    color: hotpink;
+}
+
+/* sibling combinator */
+p + h3{
+    text-decoration: underline;
+}
+
+.a + button{
+    background-color:violet;
+}
+
+/* child combinator */
+div > input{
+    background-color: rgb(111, 144, 98);
+}
+
+/* attribute selctor that can implement into text type */
+input[type="text"]{
+    color: white;
+}
+
+input[type="password"]{
+    color: white;
+}
+
+/* pseudo class
+hover */
+button:hover{
+    background: black;
+    color:white;
+}
+h3:hover{
+    color: black;
+    text-decoration: none;
+}
+
+/* active */
+button:active{
+    background-color: blue;
+}
+
+p:active{
+    font-weight: bold;
+}
+
+/* checked */
+input[type="radio"]:checked + label{
+    font-weight: bold;
+    color: red;
+}
+
+/* nth of type */
+div:nth-of-type(2n){
+    background-color: rgb(75, 111, 182) ;
+}
+
+
+/* pseudo element */
+/* ::first-letter */
+h1::first-letter{
+    color: black;
+}
+
+/* ::first-line */
+p::first-line{
+    color: green;
+}
+
+/* ::section */
+p::selection{
+    background-color: #b3d528;
+}

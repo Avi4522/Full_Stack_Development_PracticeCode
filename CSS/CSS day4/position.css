@@ -1,0 +1,45 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: maroon;
+    border: 2px solid black;
+    margin: 20px;
+    text-align: center;
+    display: inline-block;
+}
+
+.static{
+    background-color: rgb(77, 141, 17);
+    position: static;
+    top: 100px;
+    left: 100px;
+}
+
+.relative{
+    background-color: rgb(77, 141, 17);
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+
+.relative{
+    background-color: rgb(77, 141, 17);
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+.absolute{
+    background-color: rgb(77, 141, 17);
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+
+.fixed{
+    background-color: rgb(77, 141, 17);
+    position: fixed;
+    top: 100px;
+    left: 100px;
+}

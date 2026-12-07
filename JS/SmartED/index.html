@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <input type="button" onclick="myFun()" value="Click Me">
+        <!-- <p id="demo"></p> -->
+    </form>
+    <!-- <p onmouseover="mouseoverfun()">This is a test</p> -->
+    <input type="text" id='demo' onfocus="focusevent()">
+    <p onload="window.alert('page loaded successfully');">This is test</p>
+    <script>
+        function myFun() {
+            document.write("Hello World!!!!");
+        }
+        function mouseoverfun() {
+            document.write("Mouse Over Event");
+        }   
+        function focusevent() {
+            document.getElementById("demo").style.backgroundColor = "yellow";
+        }
+    </script>
+</body>
+</html>
